@@ -1,28 +1,6 @@
-Le code minimal pour faire fonctionner un code avec Minio :
-```scala
-import org.apache.spark.sql.{SparkSession, DataFrame}
-
-object SparkApp extends App {
-  val spark = SparkSession.builder()
-    .appName("SparkApp")
-    .master("local")
-    .config("fs.s3a.access.key", "minio")
-    .config("fs.s3a.secret.key", "minio123")
-    .config("fs.s3a.endpoint", "http://localhost:9000/") // A changer lors du déploiement
-    .config("fs.s3a.path.style.access", "true")
-    .config("fs.s3a.connection.ssl.enable", "false")
-    .config("fs.s3a.attempts.maximum", "1")
-    .config("fs.s3a.connection.establish.timeout", "6000")
-    .config("fs.s3a.connection.timeout", "5000")
-    .getOrCreate()
-  spark.sparkContext.setLogLevel("WARN")
-
-}
-```
-
-## Modalités de rendu
-
-1. Pull Request vers la branch `master`
-2. Dépot du rapport et du code source zippé dans cours.cyu.fr (Les accès seront bientôt ouverts)
-
-Date limite de rendu : 7 février 2026
+Lancer docker-compose.yml, une fois lancer, on peut télécharger les données dans minIo avec le premier script scala dans l'exo 1.
+Dans l'exo 2 le script main_branch-1 permet de filtré les données pour retirer les données qui sont fausse.
+main_branch-2 permet de prendre les données du datalake pour le structurer avec postgresql.
+Dans l'exo 3 ont retrouve les fichers sql pour créer les tables et prendre les données.
+Dans l'exo 4, on crée un dashboard avec streamlit pour visulaiser des données.
+Dans l'exo 5, on entraîne un modèle de régression linéaire.

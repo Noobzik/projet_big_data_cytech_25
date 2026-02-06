@@ -1,0 +1,13 @@
+[project]
+name = "ex05-ml-prediction-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "psycopg[binary]>=3.3.2",
+    "scikit-learn>=1.8.0",
+    "sqlalchemy>=2.0.46",
+]

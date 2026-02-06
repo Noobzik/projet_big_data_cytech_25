@@ -11,7 +11,15 @@ lazy val root = (project in file("."))
 libraryDependencies += "org.apache.spark" %% "spark-core" % "3.5.5"
 // https://mvnrepository.com/artifact/org.apache.spark/spark-sql
 libraryDependencies += "org.apache.spark" %% "spark-sql" % "3.5.5"
-// https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws
+// https://mvnrepository.com/artifact/ox  rg.apache.hadoop/hadoop-aws
 libraryDependencies += "org.apache.hadoop" % "hadoop-aws" % "3.3.4"
 libraryDependencies += "com.amazonaws" % "aws-java-sdk-bundle" % "1.12.262"
+libraryDependencies += "io.minio" % "minio" % "8.6.0"
 
+libraryDependencies ++= Seq(
+  "com.squareup.okhttp3" % "okhttp" % "4.12.0"
+)
+
+dependencyOverrides ++= Seq(
+  "com.squareup.okhttp3" % "okhttp" % "4.12.0"
+)
