@@ -1,0 +1,19 @@
+[project]
+name = "ex05-ml-prediction-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.42.43",
+    "flake8>=7.3.0",
+    "pandas>=3.0.0",
+    "plotly>=6.5.2",
+    "psycopg2-binary>=2.9.11",
+    "pyarrow>=23.0.0",
+    "pyment>=0.3.3",
+    "pytest>=9.0.2",
+    "s3fs>=0.4.2",
+    "scikit-learn>=1.8.0",
+    "xgboost>=3.1.3",
+]
